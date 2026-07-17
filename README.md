@@ -18,6 +18,4 @@ Theoretical Pysics Master student at UAM (Madrid)
 
 * Degree in Physics. Universidad de Salamanca. Thesis: Reference frame in the Galactic Center. Supervisors, [Ivan de Martino](https://github.com/idm-astro) and [Riccardo della Monica](https://github.com/rdellamonica). September 2022-June 2026
 
-## Stats
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=lusbermO&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lusberm&layout=compact&theme=dark)
+
