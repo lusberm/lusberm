@@ -3,7 +3,7 @@
 
 # Luis Bermejo Lumbreras
 
-Theoretical Pysics Master student at UAM (Madrid)
+Theoretical Physics Master student at UAM (Madrid)
 
 
 
