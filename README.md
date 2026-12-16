@@ -3,7 +3,7 @@
 
 # Luis Bermejo Lumbreras
 
-Theoretical Physics Master student at UAM (Madrid)
+Theoretical Physics Master student at UAM (Madrid).
 Thesis: Fast Inference for Gravitationally Lensed Gravitational Waves with Machine Learning. Supervisors, [Miguel Zumalacárregui](https://github.com/miguelzuma) and [Xikai Shan](https://github.com/xkshan97). September 2026-June 2027
 
 
